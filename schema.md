@@ -82,8 +82,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `spotter_id`
-+ belongs to user
++ index on `pack_id`
++ belongs to pack
 
 
 ## `photos` 
