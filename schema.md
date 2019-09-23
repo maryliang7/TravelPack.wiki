@@ -75,14 +75,14 @@
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null                  | 
 | `pack_id`         | integer   | not null                  |
-| `user_id`         | integer   | not null                  |
+| `spotter_id`      | integer   | not null                  |
 | `chargee_ids`     | array     | not null                  |
 | `category`        | string    | not null                  |
 | `amount`          | float     | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `user_id`
++ index on `spotter_id`
 + belongs to user
 
 
