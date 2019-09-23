@@ -42,6 +42,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `pack_id`
++ belongs to pack
 
 
 ## `events` 
@@ -81,8 +82,7 @@
 | `updated_at`      | datetime  | not null                  |
 
 + index on `user_id`
-+ index on `chargee_ids`
-
++ belongs to user
 
 
 ## `photos` 
@@ -97,7 +97,8 @@
 
 + index on `author_id`
 + index on `pack_id`
-
++ belongs to author 
++ belongs to pack 
 
 
 ## `videos` 
@@ -112,3 +113,5 @@
 
 + index on `author_id`
 + index on `pack_id`
++ belongs to author 
++ belongs to pack 
