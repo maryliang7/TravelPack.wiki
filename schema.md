@@ -16,7 +16,7 @@
 + index on `session_token, unique: true`
 
 
-## `packs` (this will be my joins table linking `User` <--> `product_listings`
+## `packs` 
 | column name         | data type | details                   |
 |:--------------------|:---------:|:--------------------------|
 | `id`                | integer   | not null, primary key     |
@@ -29,6 +29,8 @@
 | `created_at`        | datetime  | not null                  |
 | `updated_at`        | datetime  | not null                  |
 
++ has_many Schedules
++ has_many Expenses
 
 ## `schedules`
 | column name       | data type | details                   |
