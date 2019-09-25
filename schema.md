@@ -24,8 +24,8 @@
 | `pack_leader`       | integer   | not null                  |
 | `members`           | array     | not null                  |
 | `date`              | datetime  | not null                  |
-| `[schedules_schema]`| array     | not null                  |
-| `[expenses_schema]` | array     | not null                  |
+| `[schedule]`        | array     | not null                  |
+| `[expense]`         | array     | not null                  |
 | `created_at`        | datetime  | not null                  |
 | `updated_at`        | datetime  | not null                  |
 
@@ -36,7 +36,7 @@
 | `id`              | integer   | not null, primary key     |
 | `pack_id`         | integer   | not null, foreign key     |
 | `description`     | string    | not null                  |
-| `events`          | array     | not null                  |
+| `[event]`         | array     | not null                  |
 | `date`            | datetime  | not null                  |
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
@@ -50,8 +50,8 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null                  | 
-| `description`     | string    | not null                  | 
-| `address`         | string    | not null                  |
+| `description`     | string    |                           | 
+| `address`         | string    |                           |
 | `cost`            | float     | not null                  |
 | `time`            | datetime  | not null                  |
 | `created_at`      | datetime  | not null                  |
