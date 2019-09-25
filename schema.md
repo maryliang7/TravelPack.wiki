@@ -37,6 +37,7 @@
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `pack_id`         | integer   | not null, foreign key     |
+| `title`           | string    | not null                  |
 | `description`     | string    | not null                  |
 | `[event]`         | array     | not null                  |
 | `date`            | datetime  | not null                  |
